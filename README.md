@@ -1,21 +1,114 @@
-# Solution-Challenge-2025-Vritra-
-<h1>Problem Statement:Lack of Access to Healthcare in Underserved Communities</h1>
-<p>Access to healthcare is a fundamental human right, yet many underserved communities face significant barriers in obtaining essential medical services. Our project aims to bridge this gap by providing innovative, scalable, and sustainable solutions to improve healthcare access, aligning with <b>UN SDG 3: Good Health and Well-being.</b></p>
+# **Vritra HealthConnect – AI-Driven Medical Support System**
 
-<h1>ABOUT US</h1>
+Vritra HealthConnect is a **web-based healthcare support platform** designed to solve medical accessibility challenges in **underserved and rural communities**.  
+It combines **AI diagnostics, telemedicine, geolocation-based hospital search, and essential health tools** into one unified healthcare solution.
 
-<p>We are a dedicated team committed to transforming healthcare in underserved areas by providing innovative solutions and resources to improve patient care and wellness. Our focus is on leveraging technology to enhance healthcare accessibility and efficiency in communities that need it most. We strive to bridge the gap between medical advancements and their real-world implementation, ensuring equitable healthcare for all, particularly those in underrepresented and underserved regions.</p>
+---
 
-<h1>OUR VISION</h1>
-<p>Our vision is to create a world where healthcare is accessible, efficient, and effective for everyone, especially in underserved areas, by using cutting-edge technology to bridge gaps in patient care. We envision a future where innovative digital solutions empower both patients and healthcare professionals in these communities. By leveraging data-driven insights and smart healthcare systems, we aim to improve medical outcomes and overall well-being, ensuring that even the most underserved populations receive the care they need.</p>
+## 📌 **Objectives**
+- Improve healthcare access in remote & underserved regions  
+- Enable early disease detection using AI  
+- Provide real-time hospital discovery using maps  
+- Support teleconsultation with doctors  
+- Offer essential health calculators for self-assessment  
 
-<h1>OUR MISSION</h1>
+---
 
-<p>Our goal is to develop comprehensive healthcare solutions that empower patients and healthcare professionals in underserved communities, ensuring access to quality care and improved health outcomes. We aim to integrate advanced technology and AI-driven insights to enhance medical decision-making in these regions. Our commitment is to create scalable and sustainable healthcare innovations that address the unique medical needs of underserved communities worldwide, ensuring no one is left behind.</p>
+# 🚀 **Core Features**
 
-<h1>See our Website here</h1>
-<div id="material1"> AI maps underserved areas and optimizes delivery routes for efficient resource distribution, enhancing access in sectors like healthcare and logistics.<div class="video-container" onclick="playVideo()">
-        <img src="Screenshot (184).png" alt="Video Thumbnail" id="thumbnail">
-        <iframe id="youtubeVideo" src="https://youtu.be/wWzODZN3-Ec?feature=shared" frameborder="0" allowfullscreen >Video here</iframe>
-    </div>
-       
+## 🔍 **1. AI Disease Prediction**
+Predicts possible diseases based on user symptoms.  
+**Tech Used:**  
+- Python (Flask / FastAPI)  
+- Random Forest Algorithm  
+- Hugging Face Transformers  
+- Scikit-learn, Pandas, NumPy  
+
+---
+
+## 🗺️ **2. Hospital Locator**
+Interactive map showing nearby hospitals and medical facilities.  
+**Tech Used:**  
+- Leaflet.js  
+- OpenStreetMap  
+- Browser Geolocation API  
+
+---
+
+## 🏥 **3. Underserved Area Mapping**
+Displays regions with limited healthcare access using GeoJSON overlays.  
+**Tech Used:**  
+- Leaflet.js  
+- GeoJSON layers  
+- Custom backend datasets  
+
+---
+
+## 🎥 **4. Video Consultation**
+Secure video consultation with doctors via browser.  
+**Tech Used:**  
+- WebRTC  
+- PeerJS  
+- Socket.IO  
+- Node.js signaling server  
+
+---
+
+## 📅 **5. Appointment Booking System**
+Users can schedule appointments with available doctors.  
+**Tech Used:**  
+- Node.js / Python backend  
+- MongoDB Atlas  
+- (Optional) Email notifications  
+
+---
+
+# 🧮 **6. Smart Health Calculators**
+All calculators are frontend-based and built with **JavaScript**:
+
+### ✔️ **BMI Calculator**
+Calculates Body Mass Index with category suggestions.
+
+### 🍽️ **Healthy Food Calorie Calculator**
+Provides calorie estimate of food items.
+
+### 💧 **Daily Water Intake Calculator**
+Computes ideal water intake based on weight & lifestyle.
+
+### ❤️ **Blood Pressure Checker**
+Assesses BP readings and provides helpful insights.
+
+---
+
+# 🛠️ **Tech Stack Overview**
+
+## 🎨 **Frontend**
+- HTML5  
+- CSS3  
+- JavaScript (ES6+)  
+- Leaflet.js  
+- Bootstrap / Tailwind CSS (if used)
+
+## ⚙️ **Backend**
+- Python  
+- Flask / FastAPI  
+- Node.js + Express (for WebRTC signaling)
+
+## 🧠 **AI / Machine Learning**
+- Random Forest Classifier  
+- Hugging Face NLP Models  
+- Scikit-learn  
+- Pandas, NumPy  
+
+## 🗄️ **Database**
+- MongoDB / MongoDB Atlas  
+
+## 📡 **APIs & External Services**
+- WebRTC  
+- OpenStreetMap  
+- Geolocation API  
+- EmailJS / SMTP (optional)
+
+---
+
+# 📂 **Project Structure**
